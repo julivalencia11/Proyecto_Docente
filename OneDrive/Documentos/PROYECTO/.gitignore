@@ -1,0 +1,32 @@
+# ── Maven / Spring Boot ──────────────────────────────────────────
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.class
+backend/*.jar
+backend/*.war
+
+# ── Node / React ─────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ── Uploads (CVs subidos por usuarios) ───────────────────────────
+uploads/
+backend/uploads/
+
+# ── IDE / OS ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# ── Env / secretos ───────────────────────────────────────────────
+.env
+.env.*
+application-local.yml
+application-prod.yml
